@@ -1,18 +1,39 @@
 #include "windows.h"
-#include "resources.h"
+#include "resource.h"
 
 CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "manifest.xml"
 
-#include "version.rc"
-
-// https://scp-wiki.wikidot.com/scp-2293
+VS_VERSION_INFO VERSIONINFO
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+{
+    BLOCK "StringFileInfo"
+    {
+        BLOCK "040904B0"
+        {
+            VALUE "FileDescription", " "
+            VALUE "InternalName", "BalloonTipTest"
+        }
+    }
+    BLOCK "VarFileInfo"
+    {
+        VALUE "Translation", 0x0409, 0x04B0
+    }
+}
 
 STRINGTABLE
 {
     IDS_INFO_TITLE ""
+#if STATE_FARM_IS_THERE
+    IDS_INFO "Did you ever hear the Tragedy of Darth Plagueis the Wise?"
+#elif STEPHEN_KING // https://scp-wiki.wikidot.com/scp-2293
     IDS_INFO "Did you know that world-renowned writer Stephen King was once hit by a car? Just something to consider."
+#else
+    IDS_INFO "This is a test balloon"
+#endif
 }
 
+#if STEPHEN_KING
 STRINGTABLE LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
 {
     IDS_INFO "你知道世界著名的作家斯蒂芬·金被车撞过吗？想想看。"
@@ -42,3 +63,8 @@ STRINGTABLE LANGUAGE LANG_UKRAINIAN, SUBLANG_NEUTRAL
 {
     IDS_INFO "Ви знали, що всесвітньо відомого письменника Стівена Кінга одного разу збила машина? Є над чим подумати."
 }
+#endif
+
+#if STATE_FARM_IS_THERE
+IDS_STATEFARM_JINGLE WAVE "audio.wav"
+#endif
