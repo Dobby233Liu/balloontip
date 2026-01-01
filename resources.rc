@@ -1,0 +1,44 @@
+#include "windows.h"
+#include "resources.h"
+
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "manifest.xml"
+
+#include "version.rc"
+
+// https://scp-wiki.wikidot.com/scp-2293
+
+STRINGTABLE
+{
+    IDS_INFO_TITLE ""
+    IDS_INFO "Did you know that world-renowned writer Stephen King was once hit by a car? Just something to consider."
+}
+
+STRINGTABLE LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+{
+    IDS_INFO "你知道世界著名的作家斯蒂芬·金被车撞过吗？想想看。"
+}
+
+STRINGTABLE LANGUAGE LANG_SPANISH, SUBLANG_NEUTRAL
+{
+    IDS_INFO "¿Sabías que el escritor de fama mundial Stephen King fue atropellado una vez por un coche? Algo que hay que tener en cuenta."
+}
+
+STRINGTABLE LANGUAGE LANG_FRENCH, SUBLANG_NEUTRAL
+{
+    IDS_INFO "Saviez-vous que le célèbre écrivain Stephen King a déjà été renversé par une voiture ? Ça fait réfléchir."
+}
+
+STRINGTABLE LANGUAGE LANG_JAPANESE, SUBLANG_NEUTRAL
+{
+    IDS_INFO "世界的に有名な作家のスティーヴン・キングがかつて車に撥ねられたことを知っていましたか？一考に値しますね。"
+}
+
+STRINGTABLE LANGUAGE LANG_RUSSIAN, SUBLANG_NEUTRAL
+{
+    IDS_INFO "А вы знали, что всемирно известного писателя Стивена Кинга однажды сбила машина? Это так, к слову."
+}
+
+STRINGTABLE LANGUAGE LANG_UKRAINIAN, SUBLANG_NEUTRAL
+{
+    IDS_INFO "Ви знали, що всесвітньо відомого письменника Стівена Кінга одного разу збила машина? Є над чим подумати."
+}

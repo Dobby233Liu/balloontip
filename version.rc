@@ -1,0 +1,21 @@
+2 VERSIONINFO
+FILEOS 0x40004
+FILETYPE 0x1
+{
+    BLOCK "StringFileInfo"
+    {
+        BLOCK "040904B0"
+        {
+            VALUE "CompanyName", "ReactOS Project"
+            VALUE "FileDescription", "ReactOS"
+            VALUE "InternalName", "BalloonTipTest"
+            VALUE "LegalCopyright", "(C) 1996-2026 ReactOS Project"
+            VALUE "OriginalFilename", "balloon.exe"
+            VALUE "ProductName", "ReactOS Operating System"
+        }
+    }
+    BLOCK "VarFileInfo"
+    {
+        VALUE "Translation", 0x0409, 0x04B0
+    }
+}
