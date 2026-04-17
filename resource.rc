@@ -24,9 +24,7 @@ FILETYPE VFT_APP
 STRINGTABLE
 {
     IDS_INFO_TITLE ""
-#if STATE_FARM_IS_THERE
-    IDS_INFO "Did you ever hear the Tragedy of Darth Plagueis the Wise?"
-#elif STEPHEN_KING // https://scp-wiki.wikidot.com/scp-2293
+#if STEPHEN_KING // https://scp-wiki.wikidot.com/scp-2293
     IDS_INFO "Did you know that world-renowned writer Stephen King was once hit by a car? Just something to consider."
 #else
     IDS_INFO "This is a test balloon"
@@ -63,8 +61,4 @@ STRINGTABLE LANGUAGE LANG_UKRAINIAN, SUBLANG_NEUTRAL
 {
     IDS_INFO "Ви знали, що всесвітньо відомого письменника Стівена Кінга одного разу збила машина? Є над чим подумати."
 }
-#endif
-
-#if STATE_FARM_IS_THERE
-IDS_STATEFARM_JINGLE WAVE "audio.wav"
 #endif
